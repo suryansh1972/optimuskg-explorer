@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptimusKG explorer</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo"></span><b>OptimusKG explorer</b><span id="meta" class="muted"></span></div>
+  <div class="searchbar">
+    <select id="kind" title="Only this kind of node"><option value="">All kinds</option></select>
+    <div class="searchwrap">
+      <input id="q" type="search" placeholder="Search a disease, drug, gene, phenotype… (name or id)" autocomplete="off">
+      <div id="results" class="dropdown hidden"></div>
+    </div>
+  </div>
+  <nav class="crumbs" id="crumbs"></nav>
+</header>
+<main>
+  <aside id="left" class="panel"></aside>
+  <section id="center">
+    <div id="graphbar">
+      <span id="graphtitle"></span>
+      <span class="spacer"></span>
+      <button id="zin" title="Zoom in">+</button><button id="zout" title="Zoom out">−</button><button id="zfit">Fit</button>
+    </div>
+    <svg id="graph" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div id="legend"></div>
+  </section>
+  <aside id="right" class="panel"></aside>
+</main>
+<div id="toast" class="hidden"></div>
+<script src="/app.js"></script>
+</body>
+</html>
